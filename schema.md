@@ -51,4 +51,4 @@
 * 1. file-cache-queue文件夹下为对应Spider中配置使用了FileCacheQueueScheduler管理url目录，若已配置使用需在此文件夹下新建对应的queue文件夹用于存储管理url，会建立.urls.txt和.cursor.txt两个文件，便于进程中断重新启动做重复抓取，会从上次停止的url开始继续抓取，反之则无需care。
 
 ### 5. 具体实例
-* [使用webmagic抓取点评数据](http://git.weiresearch.com/common/crawler-webmagic/wikis/dianping)
+* [使用webmagic抓取点评数据](https://github.com/weishanghong/WebMagic-dianping-crawler/wiki/dianping)
